@@ -1,0 +1,5 @@
+{
+  "name": "SlideShift AI",
+  "description": "An intelligent PPTX translation tool that preserves layout, font styles, and formatting by directly manipulating the underlying XML structure of PowerPoint files using Gemini AI.",
+  "requestFramePermissions": []
+}
